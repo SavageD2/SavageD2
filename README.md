@@ -1,16 +1,36 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**SavageD2/SavageD2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🟩 SAVAGED2
 
-Here are some ideas to get you started:
+### `// CONNEXION ÉTABLIE`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`01001101 01000001 01010100 01010010 01001001 01011000`
+
+**Bienvenue dans mon espace GitHub.**
+
+`[ SYSTÈME : EN LIGNE ]` · `[ MODE : MATRIX ]`
+
+</div>
+
+---
+
+### `> whoami`
+
+**Marvin** · `@SavageD2`
+
+### `> explorer`
+
+Parcourez mes dépôts pour découvrir mes projets et expérimentations.
+
+```text
+┌─────────────────────────────────────┐
+│  ACCÈS AUTORISÉ                     │
+│  Suivez le fil vert.                │
+└─────────────────────────────────────┘
+```
+
+<div align="center">
+
+`▓▒░` **FIN DE TRANSMISSION** `░▒▓`
+
+</div>
